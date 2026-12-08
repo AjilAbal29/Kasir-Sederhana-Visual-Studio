@@ -1,0 +1,16 @@
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\bin\Debug\net10.0-windows\KasirSederhana.exe
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\bin\Debug\net10.0-windows\KasirSederhana.deps.json
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\bin\Debug\net10.0-windows\KasirSederhana.runtimeconfig.json
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\bin\Debug\net10.0-windows\KasirSederhana.dll
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\bin\Debug\net10.0-windows\KasirSederhana.pdb
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.csproj.GenerateResource.cache
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.AssemblyInfoInputs.cache
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.AssemblyInfo.cs
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.csproj.CoreCompileInputs.cache
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.dll
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\refint\KasirSederhana.dll
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.pdb
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.genruntimeconfig.cache
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\ref\KasirSederhana.dll
+C:\Users\LOQ\source\repos\KasirSederhana\KasirSederhana\obj\Debug\net10.0-windows\KasirSederhana.Form1.resources
